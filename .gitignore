@@ -132,3 +132,5 @@ dmypy.json
 .ds_store
 **/Thumbs.db
 *Zone.Identifier
+BLS_data_csv/all_data_M_2018_to_2024.xlsx
+BLS_data_csv/merged_bls1.csv
