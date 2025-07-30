@@ -1,0 +1,31 @@
+,Field,Description
+0,Field,Field Description
+1,area,"U.S. (99), state FIPS code, Metropolitan Statistical Area (MSA) code, or OEWS-specific nonmetropolitan area code "
+2,area_title,Area name 
+3,area_type,Area type: 1= U.S.; 2= State; 3= U.S. Territory; 4= Metropolitan Statistical Area (MSA); 6= Nonmetropolitan Area 
+4,prim_state,"The primary state for the given area. ""US"" is used for the national estimates. "
+5,naics,North American Industry Classification System (NAICS) code for the given industry 
+6,naics_title,North American Industry Classification System (NAICS) title for the given industry 
+7,i_group,"Industry level. Indicates cross-industry or NAICS sector, 3-digit, 4-digit, 5-digit, or 6-digit industry. For industries that OEWS no longer publishes at the 4-digit NAICS level, the “4-digit” designation indicates the most detailed industry breakdown available: either a standard NAICS 3-digit industry or an OEWS-specific combination of 4-digit industries. Industries that OEWS has aggregated to the 3-digit NAICS level (for example, NAICS 327000) will appear twice, once with the “3-digit” and once with the “4-digit” designation. "
+8,own_code,"Ownership type: 1= Federal Government; 2= State Government; 3= Local Government; 123= Federal, State, and Local Government; 235=Private, State, and Local Government; 35 = Private and Local Government; 5= Private; 57=Private, Local Government Gambling Establishments (Sector 71), and Local Government Casino Hotels (Sector 72); 58= Private plus State and Local Government Hospitals; 59= Private and Postal Service; 1235= Federal, State, and Local Government and Private Sector "
+9,occ_code,The 6-digit Standard Occupational Classification (SOC) code or OEWS-specific code for the occupation 
+10,occ_title,SOC title or OEWS-specific title for the occupation
+11,o_group,"SOC occupation level. For most occupations, this field indicates the standard SOC major, minor, broad, and detailed levels, in addition to all-occupations totals. For occupations that OEWS no longer publishes at the SOC detailed level, the “detailed” designation indicates the most detailed data available: either a standard SOC broad occupation or an OEWS-specific combination of detailed occupations. Occupations that OEWS has aggregated to the SOC broad occupation level will appear in the file twice, once with the “broad” and once with the “detailed” designation."
+12,tot_emp,Estimated total employment rounded to the nearest 10 (excludes self-employed).
+13,emp_prse,"Percent relative standard error (PRSE) for the employment estimate. PRSE is a measure of sampling error, expressed as a percentage of the corresponding estimate. Sampling error occurs when values for a population are estimated from a sample survey of the population, rather than calculated from data for all members of the population. Estimates with lower PRSEs are typically more precise in the presence of sampling error."
+14,jobs_1000,"The number of jobs (employment) in the given occupation per 1,000 jobs in the given area. Only available for the state and MSA estimates; otherwise, this column is blank. "
+15,pct_total,"Percent of industry employment in the given occupation. Percents may not sum to 100 because the totals may include data for occupations that could not be published separately. Only available for the national industry estimates; otherwise, this column is blank. "
+16,pct_rpt,"Percent of establishments reporting the given occupation for the cell. Only available for the national industry estimates; otherwise, this column is blank. "
+17,h_mean,Mean hourly wage
+18,a_mean,Mean annual wage 
+19,mean_prse,"Percent relative standard error (PRSE) for the mean wage estimate. PRSE is a measure of sampling error, expressed as a percentage of the corresponding estimate. Sampling error occurs when values for a population are estimated from a sample survey of the population, rather than calculated from data for all members of the population. Estimates with lower PRSEs are typically more precise in the presence of sampling error."
+20,h_pct10,Hourly 10th percentile wage
+21,h_pct25,Hourly 25th percentile wage
+22,h_median,Hourly median wage (or the 50th percentile)
+23,h_pct75,Hourly 75th percentile wage
+24,h_pct90,Hourly 90th percentile wage
+25,a_pct10,Annual 10th percentile wage
+26,a_pct25,Annual 25th percentile wage
+27,a_median,Annual median wage (or the 50th percentile)
+28,a_pct75,Annual 75th percentile wage
+29,a_pct90,Annual 90th percentile wage
